@@ -19,6 +19,7 @@ def load_model():
 # Website heading
 st.title("🔎 TruthLens AI 2.0")
 st.subheader("AI-Powered Fake News Prediction")
+st.markdown("**Developed by Farhana Sana | B.Tech ECE**")
 
 st.write(
     "Enter a news statement below to receive an AI-based classification."
